@@ -1,0 +1,1 @@
+import{jt as e}from"./index-g1K54iea.js";var t=()=>e(`google_connect`),n=(t,n,r)=>e(`google_request`,{method:t,url:n,body:r??null});export{t as googleConnect,n as tauriTransport};
