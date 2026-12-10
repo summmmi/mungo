@@ -1,6 +1,6 @@
 // 문서고 앱 껍데기 캐시 (빌드가 만든 파일). 노트 · 드라이브 요청은 손대지 않는다
-const CACHE = "mungo-shell-mxhw3fby";
-const FILES = ["./","./index.html","./manifest.webmanifest","./mungo-192.png","./mungo-512.png","./apple-touch-icon.png","./assets/index-BfsVRKb3.js","./assets/CanvasRenderer-B4HMoX_E.js","./assets/Filter-D7p1ILRn.js","./assets/RenderTargetSystem-ZH4jJG4-.js","./assets/WebGLRenderer-pvk-jMjq.js","./assets/WebGPURenderer-Dbx0rlF5.js","./assets/browserAll-BPdVSu7q.js","./assets/getTexelRangeRects-DUKKy0F2.js","./assets/init--turlh3c.js","./assets/pdf-DN8nWwUW.js","./assets/pdf.worker.min-ujUoxYBo.js","./assets/tauri-computer-folder-DN2EGe5V.js","./assets/webworkerAll-CRlxRO58.js","./assets/index-Bhii65ib.css","./assets/pdf.worker.min-CIqJB0yW.mjs"];
+const CACHE = "mungo-shell-mxhwo5r1";
+const FILES = ["./","./index.html","./manifest.webmanifest","./mungo-192.png","./mungo-512.png","./apple-touch-icon.png","./assets/index-DufUAn2P.js","./assets/CanvasRenderer-CXSHURYf.js","./assets/Filter-CrkcN5FI.js","./assets/RenderTargetSystem-nSoHmxUy.js","./assets/WebGLRenderer-CT4Ws94R.js","./assets/WebGPURenderer-CpYS63FD.js","./assets/browserAll-Cstb9fDO.js","./assets/getTexelRangeRects-BJFcqqzd.js","./assets/init-BXrVyEHc.js","./assets/pdf-DN8nWwUW.js","./assets/pdf.worker.min-ujUoxYBo.js","./assets/tauri-computer-folder-nFUF3pa-.js","./assets/webworkerAll-C8dTxn2v.js","./assets/index-BbF7QLtv.css","./assets/pdf.worker.min-CIqJB0yW.mjs"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
